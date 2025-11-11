@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learning Insights Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b8cee",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "card-light": "#ffffff",
+              "card-dark": "#1b2837",
+              "text-light": "#111418",
+              "text-dark": "#f0f2f4",
+              "text-muted-light": "#617589",
+              "text-muted-dark": "#a0b3c6",
+              "border-light": "#dbe0e6",
+              "border-dark": "#344558",
+              "accent-green": "#078838",
+              "accent-green-dark": "#34d399",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center bg-card-light dark:bg-card-dark p-4 md:p-6 justify-between border-b border-border-light dark:border-border-dark sticky top-0 z-10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">insights</span>
+<h1 class="text-text-light dark:text-text-dark text-xl font-bold leading-tight tracking-[-0.015em]">Learning Insights</h1>
+</div>
+<a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary/20 dark:bg-primary/30 text-primary dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors" href="#">
+<span class="truncate">Back to Hub</span>
+</a>
+</header>
+<main class="flex-1 p-4 md:p-6 lg:p-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+<!-- Playtime by Game Card -->
+<div class="lg:col-span-2 bg-card-light dark:bg-card-dark rounded-lg shadow-lg shadow-primary/5 p-6">
+<p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal mb-1">Playtime by Game</p>
+<div class="flex items-center gap-2 mb-6">
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal">This Week</p>
+<p class="text-accent-green dark:text-accent-green-dark text-base font-medium leading-normal">+8%</p>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-center gap-8">
+<div class="relative w-48 h-48 md:w-56 md:h-56">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#e6e6e6" stroke-width="4"></path>
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831" fill="none" stroke="#60a5fa" stroke-dasharray="40, 100" stroke-width="4"></path> <!-- Shapes: 40% blue -->
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831" fill="none" stroke="#f87171" stroke-dasharray="30, 100" stroke-dashoffset="-40" stroke-width="4"></path> <!-- Counting: 30% red -->
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831" fill="none" stroke="#34d399" stroke-dasharray="20, 100" stroke-dashoffset="-70" stroke-width="4"></path> <!-- Colors: 20% green -->
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831" fill="none" stroke="#c084fc" stroke-dasharray="10, 100" stroke-dashoffset="-90" stroke-width="4"></path> <!-- Name: 10% purple -->
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium">Total Playtime</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-3xl font-bold leading-tight truncate">3h 15m</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-6 gap-y-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-blue-400"></div>
+<p class="text-text-light dark:text-text-dark font-medium">Shapes</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-red-400"></div>
+<p class="text-text-light dark:text-text-dark font-medium">Counting</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-emerald-400"></div>
+<p class="text-text-light dark:text-text-dark font-medium">Colors</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-purple-400"></div>
+<p class="text-text-light dark:text-text-dark font-medium">Name</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Focus Skill Card -->
+<div class="row-start-3 lg:row-start-auto bg-card-light dark:bg-card-dark rounded-lg shadow-lg shadow-primary/5 p-6 flex flex-col">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] pb-4">Set a Focus Skill</h3>
+<div class="flex flex-col flex-1">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Focus Skill</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-light dark:text-text-dark focus:outline-none focus:ring-2 focus:ring-primary border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark focus:border-primary dark:focus:border-primary h-14 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark p-[15px] text-base font-normal leading-normal appearance-none bg-no-repeat bg-right" style="background-image: url(&quot;data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23617589'%3e%3cpath d='M7 10l5 5 5-5H7z'/%3e%3c/svg%3e&quot;); background-position: right 0.75rem center; background-size: 1.5em 1.5em;">
+<option>Counting</option>
+<option>Colors</option>
+<option>Shapes</option>
+<option>Name Recognition</option>
+</select>
+</label>
+<div class="mt-auto pt-6">
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Save Changes</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Skills Progress Card -->
+<div class="lg:col-span-3 bg-card-light dark:bg-card-dark rounded-lg shadow-lg shadow-primary/5 p-6">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6">
+<div>
+<p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal mb-1">Skills Progress</p>
+<div class="flex items-center gap-2">
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal">This Week</p>
+<p class="text-accent-green dark:text-accent-green-dark text-base font-medium leading-normal">+5%</p>
+</div>
+</div>
+<p class="text-text-light dark:text-text-dark tracking-light text-4xl font-bold leading-tight truncate mt-2 sm:mt-0">75% Avg.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 items-end justify-items-center h-64 px-3">
+<div class="w-full h-full flex flex-col-reverse items-center gap-2">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-bold leading-normal tracking-[0.015em] shrink-0">Color</p>
+<div class="w-3/4 bg-primary/20 dark:bg-primary/30 rounded-full h-full flex flex-col-reverse">
+<div class="bg-primary rounded-full w-full" style="height: 90%;"></div>
+</div>
+</div>
+<div class="w-full h-full flex flex-col-reverse items-center gap-2">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-bold leading-normal tracking-[0.015em] shrink-0">Shape</p>
+<div class="w-3/4 bg-primary/20 dark:bg-primary/30 rounded-full h-full flex flex-col-reverse">
+<div class="bg-primary rounded-full w-full" style="height: 60%;"></div>
+</div>
+</div>
+<div class="w-full h-full flex flex-col-reverse items-center gap-2">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-bold leading-normal tracking-[0.015em] shrink-0">Count</p>
+<div class="w-3/4 bg-primary/20 dark:bg-primary/30 rounded-full h-full flex flex-col-reverse">
+<div class="bg-primary rounded-full w-full" style="height: 75%;"></div>
+</div>
+</div>
+<div class="w-full h-full flex flex-col-reverse items-center gap-2">
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-bold leading-normal tracking-[0.015em] shrink-0">Name</p>
+<div class="w-3/4 bg-primary/20 dark:bg-primary/30 rounded-full h-full flex flex-col-reverse">
+<div class="bg-primary rounded-full w-full" style="height: 72%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Accessibility Widget -->
+<button class="fixed bottom-6 right-6 bg-card-light dark:bg-card-dark p-3 rounded-full shadow-2xl shadow-primary/20 text-primary dark:text-white border border-border-light dark:border-border-dark hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-3xl">record_voice_over</span>
+</button>
+</div>
+</body></html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LearnHub Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            overflow: hidden; /* Prevent scrolling of the body itself */
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FF7F50", // Coral Pink for CTA
+              "sky-blue": "#87CEEB",
+              "butter-yellow": "#FDEE87",
+              "soft-lavender": "#E6E6FA",
+              "mint-green": "#98FF98",
+              "text-dark": "#111418",
+              "text-light": "#617589"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "1.5rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            boxShadow: {
+                'soft': '0 8px 16px rgba(0, 0, 0, 0.1)',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen w-full flex-col bg-gradient-to-br from-sky-blue via-butter-yellow to-soft-lavender overflow-hidden">
+<!-- Floating Shapes Background -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<span class="material-symbols-outlined absolute -top-10 -left-10 text-9xl text-white/30 transform rotate-12">star</span>
+<span class="material-symbols-outlined absolute top-1/4 right-10 text-8xl text-white/30 transform -rotate-12">circle</span>
+<span class="material-symbols-outlined absolute bottom-1/4 -left-5 text-7xl text-white/30 transform rotate-45">change_history</span>
+<span class="material-symbols-outlined absolute -bottom-10 right-1/3 text-9xl text-white/30 transform rotate-6">star</span>
+<span class="material-symbols-outlined absolute top-1/2 left-1/3 text-5xl text-white/30 transform -rotate-45">circle</span>
+</div>
+<div class="relative z-10 flex h-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between shrink-0">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<img class="w-10 h-10" data-alt="Waving sun mascot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkP9DmflpRXkZalmU10EXBL6puTNKYfnj96Tzc9EOxp_IL3Wia9fxMqV5pjpyw5lZ3OvGPEMM9_d7hqkJ-1UJhVqMQpRNTq9m7MSzkSMkfmbyMlCjkOPPviZ98DBe2PCGJTqft8WXKbXfODGrIXIftYxOV40J1Y5q8yrXB2IYLgdSt0g4C0auak8-vqz9szz51wpgSMT5DnHAsVx4dEh1bXEba66Ow-PdxttEIS-Huwy_WtHyz98lWatJAJ6W2SHYx5pRaLNIZNao"/>
+</div>
+<h2 class="text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center lg:hidden">Home</h2>
+<div class="hidden lg:flex flex-1 items-center justify-center gap-8 text-text-dark font-bold">
+<a class="flex items-center gap-2 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span>Home</span>
+</a>
+<a class="flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span>Stickers</span>
+</a>
+<a class="flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">lock</span>
+<span>Parent Dashboard</span>
+</a>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 w-12 bg-transparent text-text-dark">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Child's profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaxqKEmmlZylwVY5CoFD3_2j3ocQ9EJZg4ysYEzlhtaDLnB-ftZT6W7EEaYImk3TweyLMUybCM3AEO2ktAkV0N8swJT2QZ6vfHMOplDJwn1T7EluxGiF59GvDS9bmSO3ouuyjmTC0k2M22Sfrt71FcWwGj1uv7RK6eErbH6-Q2RnFNdFFLCmsZkvImuLdw-sQIA6tsHuR2SSpPI_Bl1TKmidoyRdf2CKkfbeuzynkfYz19QcKMaQbOSdYsLmmKYEvIpKfmAAxfx-4");'></div>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-4 pt-2 pb-24 lg:pb-4">
+<!-- Headline Text -->
+<h1 class="text-text-dark tracking-tight text-[40px] md:text-5xl font-extrabold leading-tight text-center pb-6 pt-4">Play &amp; Learn!</h1>
+<!-- Image Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 max-w-7xl mx-auto">
+<!-- Card 1 -->
+<div class="flex flex-col gap-4 p-4 bg-white/70 backdrop-blur-sm rounded-lg shadow-soft text-center items-center">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-contain rounded-xl" data-alt="Paint palette icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBy-uDWw-h0l---TTfyFQF8CSfddOBkM18uwOdbCT_GLaeF4e0Qn9DwCf4xPn2fpEs8qGZjhFuCr3uNxdckE7tghijQ4jzzX4pljm2wF8-3Pe0zptm9byD7rlzlzaxoRZ4-G2ZRa85veeJryn-CoGtOf4PoRfNJHKTNfgfGbpwnm-8nzUXjzaGuwIc5-_QOe7UEH-WrAUAA2q0URYeWA-BehvzRkeTdIEXTkqc5nB0OFnNo_a1MlQM4jFKjJ9C91Aq4BJWBu4E6Z7w");'></div>
+<div class="flex flex-col items-center gap-2 w-full">
+<p class="text-text-dark text-xl font-bold leading-normal">Color Mix</p>
+<button class="w-full max-w-xs rounded-full bg-primary py-3 text-white text-lg font-bold">Play</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col gap-4 p-4 bg-white/70 backdrop-blur-sm rounded-lg shadow-soft text-center items-center">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-contain rounded-xl" data-alt="Geometric shapes icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkLB64SCbr9Uy4d1g7vO7vLT1UycyAeTbrklAjHdGZ6ENAoZyCYn8iRd855h6nLBZhkRToSwf30pbNcOcErhMhGAoVGk_2W4rxJiqr5Z3YFEr4ArkNirCe2AGygPIRwqJ-r4sFoepD3QBU23VFJqUoZH-rAevnzvQY7wk2U2Um98DUjFgzQu9Zc1gGk-azqKN-HgrI8j9FgZGOr0E0bC7pqT9NROX_yZZKoBVv4MQf3qFu5Sy8eKfXgz9GN00QmizMAxsVLV9-sgM");'></div>
+<div class="flex flex-col items-center gap-2 w-full">
+<p class="text-text-dark text-xl font-bold leading-normal">Shape Sorter</p>
+<button class="w-full max-w-xs rounded-full bg-primary py-3 text-white text-lg font-bold">Play</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col gap-4 p-4 bg-white/70 backdrop-blur-sm rounded-lg shadow-soft text-center items-center">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-contain rounded-xl" data-alt="Apple with numbers icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCon66jkapNJh3ddkMWR3NheDaDjxY3j17aD9gERrjdNLerb283NRHauQVVWqnW--S4h9RczMrrczpoi-wXj7AKDpEMzJXGiq14_w7lp8yry-H3CWpJ9BZyzAno_Kpc9bGNAWnWpUJbUfcvX7j_jN3AGhSpVEf_yChltHlV4R-Unh3ZK1OxLBZLeLXwzpFCztBJLVVe5dAFCznA-vVVy_YXyXampdXSkCugOL7Y5jiobFsftpBR4DDQyF8oCC-BmJgNGBwkNKfUljc");'></div>
+<div class="flex flex-col items-center gap-2 w-full">
+<p class="text-text-dark text-xl font-bold leading-normal">Counting Fun</p>
+<button class="w-full max-w-xs rounded-full bg-primary py-3 text-white text-lg font-bold">Play</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex flex-col gap-4 p-4 bg-white/70 backdrop-blur-sm rounded-lg shadow-soft text-center items-center">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-contain rounded-xl" data-alt="ABC blocks icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWyuVWMA_B5J3XY7LvUarOCgqThUU60VGN0RFFm6Ht0UwSJkHAh0lN7jyLxsnl1hIYfzmOY_RPP1Hx8xMJtudamfc-RI7TMWcqqJ-jhw5RZZmvyI1OFia5-JqFKpJ7ik61aseqduFGfRG8cwBO1WT2UMOrurvpPcHu-18NLCp7cPfEPDA1mNVh3g5Y88S_cYYPPJuUUnbO_zKU2ZPWWn6lu9sXdG3qU90hagWGf5gjGw634DmPjFeN19FazHvCfdch0QAJ4gJqQLk");'></div>
+<div class="flex flex-col items-center gap-2 w-full">
+<p class="text-text-dark text-xl font-bold leading-normal">My Name</p>
+<button class="w-full max-w-xs rounded-full bg-primary py-3 text-white text-lg font-bold">Play</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar -->
+<div class="absolute bottom-0 left-0 right-0 z-20 flex lg:hidden gap-2 border-t border-white/50 bg-white/50 backdrop-blur-sm px-4 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+<div class="flex h-8 w-16 items-center justify-center rounded-full bg-primary/20">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-primary text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-light" href="#">
+<div class="flex h-8 w-16 items-center justify-center rounded-full">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<p class="text-text-light text-xs font-medium leading-normal tracking-[0.015em]">Stickers</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-light" href="#">
+<div class="flex h-8 w-16 items-center justify-center rounded-full">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<p class="text-text-light text-xs font-medium leading-normal tracking-[0.015em]">Parent Dashboard</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

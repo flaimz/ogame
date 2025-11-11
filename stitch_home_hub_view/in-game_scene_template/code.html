@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LearnHub Game</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&amp;display=swap" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 700,
+        'GRAD' 0,
+        'opsz' 48
+      }
+    </style>
+<script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b8cee",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Nunito", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "1rem", 
+                "lg": "2rem", 
+                "xl": "3rem", 
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#FDFBF6]">
+<div class="relative flex h-auto min-h-screen w-full flex-col font-display group/design-root overflow-hidden">
+<div class="flex flex-col mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<!-- Top App Bar -->
+<header class="flex h-24 items-center justify-between py-4">
+<button class="flex h-12 min-w-[120px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full bg-white px-5 text-lg font-extrabold text-[#111418] shadow-lg shadow-gray-200/50">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+<span>Home</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-5xl text-yellow-400">star</span>
+<span class="material-symbols-outlined text-5xl text-yellow-400">star</span>
+<span class="material-symbols-outlined text-5xl text-yellow-400">star</span>
+<span class="material-symbols-outlined text-5xl text-gray-300">star</span>
+<span class="material-symbols-outlined text-5xl text-gray-300">star</span>
+</div>
+</div>
+</header>
+<!-- Main Game Area -->
+<main class="flex flex-1 flex-col items-center justify-center py-8">
+<div class="flex w-full max-w-5xl flex-col items-center justify-center gap-8 rounded-xl bg-white/50 p-6 md:p-12" style="aspect-ratio: 16 / 10;">
+<h1 class="text-[#111418] text-center text-4xl font-black tracking-tight md:text-6xl">Which one is the circle?</h1>
+<div class="flex w-full flex-1 flex-wrap items-center justify-center gap-4 md:gap-8">
+<button class="flex h-32 w-32 md:h-48 md:w-48 cursor-pointer items-center justify-center rounded-xl bg-[#FFC2E2] shadow-[0_10px_40px_-10px_rgba(255,194,226,0.9)] transition-transform duration-200 ease-in-out hover:scale-105 active:scale-95">
+<div class="w-16 h-16 md:w-24 md:h-24 bg-white" style="clip-path: polygon(50% 0%, 0% 100%, 100% 100%);"></div>
+</button>
+<button class="flex h-32 w-32 md:h-48 md:w-48 cursor-pointer items-center justify-center rounded-full bg-[#A3E4D7] shadow-[0_10px_40px_-10px_rgba(163,228,215,0.9)] transition-transform duration-200 ease-in-out hover:scale-105 active:scale-95">
+<div class="w-16 h-16 md:w-24 md:h-24 bg-white rounded-full"></div>
+</button>
+<button class="flex h-32 w-32 md:h-48 md:w-48 cursor-pointer items-center justify-center rounded-xl bg-[#FDFD96] shadow-[0_10px_40px_-10px_rgba(253,253,150,0.9)] transition-transform duration-200 ease-in-out hover:scale-105 active:scale-95">
+<div class="w-16 h-16 md:w-24 md:h-24 bg-white"></div>
+</button>
+<button class="flex h-32 w-32 md:h-48 md:w-48 cursor-pointer items-center justify-center rounded-xl bg-[#D7BDE2] shadow-[0_10px_40px_-10px_rgba(215,189,226,0.9)] transition-transform duration-200 ease-in-out hover:scale-105 active:scale-95">
+<div class="w-16 h-16 md:w-24 md:h-24 bg-white -rotate-45"></div>
+</button>
+</div>
+</div>
+</main>
+<!-- Accessibility Toggle -->
+<div class="fixed bottom-4 right-4">
+<button class="flex h-16 w-16 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-4xl">volume_up</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
